@@ -228,7 +228,7 @@ Request spectrum data from a receiver by id.
 
 Once subscribed to a spectrum channel you will continue to receive spectrum data from the server in the form of binary encoded websocket messages until you unsubscribe.
 
-For more information see [Binary Messages#Spectrum](https://github.com/nricciar/sparksdr-websocket-demo/wiki/Binary-Messages#spectrum)
+For more information see [Binary Messages#Spectrum](https://github.com/nricciar/sparkplug/wiki/Binary-Messages#spectrum)
 
 ## subscribeToAudio
 
@@ -249,4 +249,4 @@ Request audio from a receiver by id.
 
 Once subscribed to an audio channel you will continue to receive chunked audio data from the server in the form of binary encoded websocket messages until you unsubscribe.
 
-For more information see [Binary Messages#Audio](https://github.com/nricciar/sparksdr-websocket-demo/wiki/Binary-Messages#audio)
+For more information see [Binary Messages#Audio](https://github.com/nricciar/sparkplug/wiki/Binary-Messages#audio)
